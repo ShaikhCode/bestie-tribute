@@ -60,11 +60,7 @@ export function Gallery({ onContinue }: GalleryProps) {
             }}
             viewport={{ once: true }}
             className="group relative bg-white rounded-2xl p-3 shadow-xl border border-white/50 overflow-hidden"
-            initial={{
-  opacity: 0,
-  y: 30,
-  rotate: i % 2 === 0 ? -4 : 4,
-}}
+           
           >
             {/* Sticker */}
 
