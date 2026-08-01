@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #3d3d3d;
+  background: #fff8fc;
+  overflow-x: hidden;
+}
+
+/* Animated pastel gradient background, shared across the whole experience */
+.bestie-bg {
+  background: linear-gradient(120deg, #ffd6e0 0%, #fff8fc 35%, #c8b6ff 70%, #b8f2e6 100%);
+  background-size: 300% 300%;
+  animation: gradientShift 18s ease infinite;
+}
+
+/* Glassmorphism card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 1.75rem;
+  box-shadow: 0 8px 32px 0 rgba(255, 143, 171, 0.25);
+}
+
+/* Signature element: passport "stamp" markers used to mark progress
+   through the friendship journey (see PassportStrip.tsx) */
+.stamp {
+  border: 2.5px dashed rgba(61, 61, 61, 0.35);
+  transform: rotate(-6deg);
+}
+
+::selection {
+  background: #ffe66d;
+  color: #3d3d3d;
+}
+
+/* Custom scrollbar, kept quiet */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #ff8fab;
+  border-radius: 999px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
