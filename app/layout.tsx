@@ -19,6 +19,11 @@ const nunito = Nunito({
 export const metadata: Metadata = {
   title: "BestieVerse 🤍",
   description: "A little corner of the internet dedicated to my best friend.",
+  icons: {
+    icon: "/images/image.png",
+    shortcut: "/images/image.png",
+    apple: "/images/image.png",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -29,12 +29,12 @@ export const REASONS_YOURE_ANNOYING: { text: string; emoji: string }[] = [
 ];
 
 export const MEMORY_GALLERY: MemoryCard[] = [
-  { id: "m1", caption: "The time we got lost for 'ten minutes'", emoji: "🗺️" },
-  { id: "m2", caption: "That plan that made zero sense but worked", emoji: "🎯" },
-  { id: "m3", caption: "The photo neither of us will delete", emoji: "📷" },
-  { id: "m4", caption: "3am, terrible decisions, no regrets", emoji: "🌙" },
-  { id: "m5", caption: "The inside joke nobody else understands", emoji: "🤫" },
-  { id: "m6", caption: "That meltdown that's funny now", emoji: "😂" },
+  { id: "m1", caption: "The time we got lost for 'ten minutes'", emoji: "🗺️",image:"", },
+  { id: "m2", caption: "That plan that made zero sense but worked", emoji: "🎯",image:"" },
+  { id: "m3", caption: "The photo neither of us will delete", emoji: "📷", image:""},
+  { id: "m4", caption: "3am, terrible decisions, no regrets", emoji: "🌙" ,image:""},
+  { id: "m5", caption: "The inside joke nobody else understands", emoji: "🤫",image:"" },
+  { id: "m6", caption: "That meltdown that's funny now", emoji: "😂" ,image:""},
 ];
 
 export const FRIENDSHIP_STATS: StatItem[] = [

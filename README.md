@@ -3,7 +3,7 @@
 An interactive, animated website built to celebrate a friendship — funny, chaotic,
 wholesome, and entirely non-romantic by design.
 
-# demo -- 
+# demo -- https://bestie-tribute.vercel.app/
 
 ## Getting started
 

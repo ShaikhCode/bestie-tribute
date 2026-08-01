@@ -20,6 +20,7 @@ export interface MemoryCard {
   id: string;
   caption: string;
   emoji: string;
+  image?: string;
 }
 
 export interface StatItem {
