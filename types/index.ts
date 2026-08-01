@@ -18,7 +18,8 @@ export interface PassportStop {
 
 export interface MemoryCard {
   id: string;
-  caption: string;
+  title: string;
+  subtitle: string;
   emoji: string;
   image?: string;
 }

@@ -29,14 +29,50 @@ export const REASONS_YOURE_ANNOYING: { text: string; emoji: string }[] = [
 ];
 
 export const MEMORY_GALLERY: MemoryCard[] = [
-  { id: "m1", caption: "The time we got lost for 'ten minutes'", emoji: "🗺️",image:"", },
-  { id: "m2", caption: "That plan that made zero sense but worked", emoji: "🎯",image:"" },
-  { id: "m3", caption: "The photo neither of us will delete", emoji: "📷", image:""},
-  { id: "m4", caption: "3am, terrible decisions, no regrets", emoji: "🌙" ,image:""},
-  { id: "m5", caption: "The inside joke nobody else understands", emoji: "🤫",image:"" },
-  { id: "m6", caption: "That meltdown that's funny now", emoji: "😂" ,image:""},
+  {
+    id: "m1",
+    
+    title: "Main Character Energy 😎",
+    subtitle: "Looking innocent while secretly planning absolute chaos.",
+    emoji: "🎩",
+    image: "/gifs/smart1.gif",
+  },
+  {
+    id: "m2",
+    title: "Always Had My Back 🤍",
+    subtitle: "No matter what happened, I always knew you were there.",
+    emoji: "🤗",
+    image: "/gifs/hug.gif",
+  },
+  {
+    id: "m3",
+    title: "Randomly Appearing ✨",
+    subtitle: "You somehow make an ordinary day feel better just by showing up.",
+    emoji: "👋",
+    image: "/gifs/hi.gif",
+  },
+  {
+    id: "m4",
+    title: "When Life Gets Tough 🥺",
+    subtitle: "Even on difficult days, our friendship stayed strong.",
+    emoji: "💙",
+    image: "/gifs/sad.gif",
+  },
+  {
+    id: "m5",
+    title: "Waiting for Your Reply 😂",
+    subtitle: "Last seen... 4 hours ago. Worth the wait though.",
+    emoji: "🪟",
+    image: "/gifs/window.gif",
+  },
+  {
+    id: "m6",
+    title: "Certified Bestie Affection 😂",
+    subtitle: "Don't overthink it... this is just how our friendship works 🤝",
+    emoji: "😘",
+    image: "/gifs/kiss.gif",
+  },
 ];
-
 export const FRIENDSHIP_STATS: StatItem[] = [
   {
     label: "Days Together",
