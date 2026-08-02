@@ -1,3 +1,21 @@
+/**
+ * ─────────────────────────────────────────────────────────────
+ * Project:  BestieVerse
+ *
+ * Designed & Developed by
+ *   Hussain Shaikh
+ *
+ * GitHub:    https://github.com/ShaikhCode
+ * LinkedIn:  https://www.linkedin.com/in/mohd-hussain-shaikh-6610bb318
+ * Instagram: https://instagram.com/hussain.shaikh.17
+ *
+ * Thanks for taking the time to read through the source — hope
+ * it's a fun peek behind the curtain. Keep building awesome things 🚀
+ * ─────────────────────────────────────────────────────────────
+ */
+
+
+
 import type { Metadata } from "next";
 import { Poppins, Nunito } from "next/font/google";
 import "./globals.css";

@@ -37,6 +37,8 @@ export default function Home() {
     setStep((s) => Math.min(s + 1, FLOW.length - 1));
   }
 
+// Purely decorative — lazy-loaded client-side only so it never blocks
+// first paint of the actual content.
   return (
     <main className="relative">
       <PassportStrip currentPage={current} />

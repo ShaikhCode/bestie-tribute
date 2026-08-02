@@ -65,13 +65,20 @@ export const MEMORY_GALLERY: MemoryCard[] = [
     emoji: "🪟",
     image: "/gifs/window.gif",
   },
+  //  {
+  //    id: "m6",
+  //    title: "Certified Bestie Affection 😂",
+  //    subtitle: "Don't overthink it... this is just how our friendship works 🤝",
+  //    emoji: "😘",
+  //    image: "/gifs/kiss.gif",
+  //  },
   {
-    id: "m6",
-    title: "Certified Bestie Affection 😂",
-    subtitle: "Don't overthink it... this is just how our friendship works 🤝",
-    emoji: "😘",
-    image: "/gifs/kiss.gif",
-  },
+  id: "m7",
+  title: "Too Cool for This World 😌",
+  subtitle: "Confidence level: 1000%. Humility level: still loading...",
+  emoji: "😎",
+  image: "/gifs/handsome.gif",
+},
 ];
 export const FRIENDSHIP_STATS: StatItem[] = [
   {
